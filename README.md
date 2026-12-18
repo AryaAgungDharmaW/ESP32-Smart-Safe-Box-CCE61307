@@ -130,35 +130,3 @@ Seluruh pengujian dijalankan langsung pada prototipe fisik melalui Serial Monito
 | **T7** | Reliability & WDT | Lockout 3× salah PIN (`15 dtk`) pulih otomatis; `TESTWDT` memicu `task_wdt` (`CPU 1`, `t=288302 ms`) dan auto-reboot `5 dtk` ke *Safe State* `50°` (`TASK_WDT`) | **Lulus** |
 | **T8** | Power & BC547 | Stabil di `240 MHz` tanpa `BROWNOUT`; `LCD Backlight OFF` otomatis setelah `30 dtk` idle dan menyala kembali saat aktif; buzzer 5 V via BC547 nyaring | **Lulus** |
 | **T9** | Integrasi Penuh | Siklus kontinu end-to-end (buka PIN → buka/tutup pintu → jeda `1500 ms` → `Backlight OFF` → tamper cahaya → disarm PIN → `AUTO_LOCK_TIMER` ke `50°`) sukses tanpa crash | **Lulus** |
-
----
-
-## Struktur Repository
-
-```text
-ESP32-Smart-Safe-Box-CCE61307/
-├── README.md
-├── .gitignore
-├── ESP32_ProjectMnM/
-│   └── ESP32_ProjectMnM.ino
-└── docs/
-    ├── diagram_blok_sistem.png
-    ├── diagram_skematik_wiring.png
-    ├── flowchart_fsm_program.png
-    ├── foto_depan_brankas.png
-    ├── foto_dalam_rangkaian.png
-    └── pengujian_T1_T9/
-        ├── T1a_input_pin_benar.png
-        ├── T1b_kunci_manual.png
-        ├── T1c_ganti_pin.png
-        ├── T2a_smart_autolock.png
-        ├── T2b_buka_paksa.png
-        ├── T3_timer_pwm.png
-        ├── T4_adc_ldr.png
-        ├── T5_i2c_uart.png
-        ├── T6a_autolock_30s.png
-        ├── T6b_autolock_15s.png
-        ├── T7_reliability_wdt.png
-        ├── T8_power_buzzer.png
-        └── T9_integration.png
-```
