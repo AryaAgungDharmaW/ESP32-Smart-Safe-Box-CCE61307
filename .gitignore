@@ -1,0 +1,16 @@
+# Arduino / Build artifacts
+build/
+*.hex
+*.bin
+*.elf
+*.map
+*.o
+*.d
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.tmp
+*.bak
